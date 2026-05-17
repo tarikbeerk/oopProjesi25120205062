@@ -1,0 +1,14 @@
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\bin\Debug\net10.0\oopprojesi_25120205062.exe
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\bin\Debug\net10.0\oopprojesi_25120205062.deps.json
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\bin\Debug\net10.0\oopprojesi_25120205062.runtimeconfig.json
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\bin\Debug\net10.0\oopprojesi_25120205062.dll
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\bin\Debug\net10.0\oopprojesi_25120205062.pdb
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.AssemblyInfoInputs.cache
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.AssemblyInfo.cs
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.csproj.CoreCompileInputs.cache
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.dll
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\refint\oopprojesi_25120205062.dll
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.pdb
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\oopprojesi_25120205062.genruntimeconfig.cache
+C:\Users\tarik\OneDrive\Masaüstü\c#\oopprojesi_25120205062\oopprojesi\obj\Debug\net10.0\ref\oopprojesi_25120205062.dll

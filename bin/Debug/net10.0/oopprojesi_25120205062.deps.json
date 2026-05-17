@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "oopprojesi_25120205062/1.0.0": {
+        "runtime": {
+          "oopprojesi_25120205062.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "oopprojesi_25120205062/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
